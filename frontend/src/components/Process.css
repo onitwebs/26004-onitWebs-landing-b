@@ -1,0 +1,48 @@
+#process {
+    padding: 40px 20px;
+    background: #faf3df;
+    text-align: center;
+}
+
+#process h2 {
+    margin: 0 0 12px;
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+#process > p {
+    margin: 0 0 32px;
+    color: #666;
+    line-height: 1.6;
+}
+
+#process > div {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#process div article {
+    padding: 24px 20px;
+    background: #fff;
+    border-radius: 8px;
+    text-align: left;
+}
+
+#process article span {
+    color: #c9a84c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#process article h3 {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+#process article p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
